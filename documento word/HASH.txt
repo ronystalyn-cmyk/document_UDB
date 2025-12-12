@@ -1,0 +1,11 @@
+PS C:\Users\Soporte\Documents\UDB maestria\Comercio Electronico\trabajo final autoria\documento word> certutil -hashfile '.\Fundamentación del Modelo de Negocio.docx' SHA256
+SHA256 hash de .\Fundamentación del Modelo de Negocio.docx:
+8c6d4b7a7e534f96423fed38dfdb5d7b488d66c9ce88149a2afc7a6ffbe38037
+CertUtil: -hashfile comando completado correctamente.
+PS C:\Users\Soporte\Documents\UDB maestria\Comercio Electronico\trabajo final autoria\documento word>
+
+
+
+HASH 
+
+8c6d4b7a7e534f96423fed38dfdb5d7b488d66c9ce88149a2afc7a6ffbe38037

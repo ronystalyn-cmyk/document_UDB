@@ -1,0 +1,10 @@
+PS C:\Users\Soporte\Documents\UDB maestria\Comercio Electronico\trabajo final autoria\presentacion> certutil -hashfile .\Presentacion_WOAMI_TECH.pptx SHA256
+SHA256 hash de .\Presentacion_WOAMI_TECH.pptx:
+0ca4261fdfd8fde33dc8f1aa93b8a82a1a513d3f8742df3b485804bafe0167d8
+CertUtil: -hashfile comando completado correctamente.
+PS C:\Users\Soporte\Documents\UDB maestria\Comercio Electronico\trabajo final autoria\presentacion>
+
+
+hash 
+0ca4261fdfd8fde33dc8f1aa93b8a82a1a513d3f8742df3b485804bafe0167d8
+
